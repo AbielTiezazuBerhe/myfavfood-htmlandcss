@@ -13,6 +13,29 @@ function showSlides() {
     setTimeout(showSlides, 3000); // Change image every 3 seconds
 }
 
+// Accordion logic
+const accordionHeaders = document.querySelectorAll('.accordion-header');
+
+accordionHeaders.forEach(header => {
+    header.addEventListener('click', () => {
+        const item = header.parentElement;
+        const content = header.nextElementSibling;
+        const isActive = header.classList.contains('active');
+
+        // Close all other items
+        document.querySelectorAll('.accordion-header').forEach(h => {
+            h.classList.remove('active');
+            h.nextElementSibling.style.display = 'none';
+        });
+
+        // Toggle current item
+        if (!isActive) {
+            header.classList.add('active');
+            content.style.display = 'block';
+        }
+    });
+});
+
 const facts = [
     "Zigni is traditionally made with Berbere, a spicy Ethiopian/Eritrean spice blend.",
     "It is usually served on top of Injera, which acts as both a plate and a spoon!",

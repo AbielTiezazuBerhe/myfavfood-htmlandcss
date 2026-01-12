@@ -59,6 +59,55 @@ main {
     to {opacity: 1}
 }
 
+.accordion {
+    margin-top: 2rem;
+    text-align: left;
+}
+
+.accordion-item {
+    border-bottom: 1px solid #ddd;
+}
+
+.accordion-header {
+    width: 100%;
+    padding: 1rem;
+    background: #f9f9f9;
+    color: #333;
+    text-align: left;
+    border: none;
+    outline: none;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.3s;
+}
+
+.accordion-header:hover {
+    background: #eee;
+}
+
+.accordion-header.active {
+    background: #a52a2a;
+    color: white;
+}
+
+.accordion-content {
+    display: none;
+    padding: 1rem;
+    background: white;
+}
+
+.accordion-content ul, .accordion-content ol {
+    margin: 0;
+    padding-left: 1.5rem;
+}
+
+.accordion-content li {
+    margin-bottom: 0.5rem;
+}
+
 .interactions {
     margin-top: 2rem;
     display: flex;
